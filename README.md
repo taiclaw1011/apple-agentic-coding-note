@@ -10,9 +10,14 @@ Apple〈Agentic coding practice〉的繁體中文讀書筆記。
 
 寫程式的成本降低之後，工作方式跟著改變。全篇分三課：輕手還是重手、跟上 agent 的速度、可組合的 Xcode。想用聽的，另有[中文講解影片（約 9 分鐘）](https://youtu.be/oCwIOZVnzps)。
 
+### Episode 2｜Prototype with intention（已發布）
+
+[怎麼讓 agent 做出不平庸的設計？](episodes/02-prototype-with-intention.md)
+
+agent 沒被具體要求時，會給你平均、還可以的東西。全篇分三招：先發散、住過的資料、調整面板。想用聽的，另有[中文講解影片（約 10 分鐘）](https://youtu.be/f9dMXFMIMvE)。
+
 ### 整理中
 
-- Episode 2｜Prototype with intention（待整理）
 - Episode 3｜Plans and Validations（待整理）
 - Episode 4｜Performance is the feature（待整理）
 - Episode 5｜Beyond the task（待整理）
