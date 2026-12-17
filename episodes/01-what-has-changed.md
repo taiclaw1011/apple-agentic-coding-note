@@ -31,8 +31,6 @@ Nathan 在 Apple 擔任工程經理（engineering manager），所屬的 Develop
 
 ## 第 1 課｜輕手還是重手：什麼時候該強力引導 agent
 
-> 影片版這一段：https://youtu.be/oCwIOZVnzps
-
 ### 蛇行開發路徑
 
 Nathan 描述了一個很多人都會掉進去的情況，他稱為**蛇行開發路徑**（serpentine development path）：你用一種方式下 prompt，接著發現其實不想要那樣，改成加另一個功能。這種來回可以大到整個功能換掉，也可以小到「按鈕往左一點；不對，太左了；往右一點；又太右了」。
@@ -104,8 +102,6 @@ Nathan 描述了一個很多人都會掉進去的情況，他稱為**蛇行開�
 ---
 
 ## 第 2 課｜跟上 agent 的速度：該看什麼、可以略過什麼
-
-> 影片版這一段：https://youtu.be/oCwIOZVnzps
 
 主持人提到，很多開發者在這種新的工作方式裡遇到的困難，是很難跟上 agent 的速度，也很難一路理解它到底在做什麼。Nathan 說，這個問題有幾種不同的形式。
 
@@ -193,8 +189,6 @@ Nathan 描述了一個很多人都會掉進去的情況，他稱為**蛇行開�
 ---
 
 ## 第 3 課｜可組合的 Xcode：四種接點，以及反過來接 Xcode
-
-> 影片版這一段：https://youtu.be/oCwIOZVnzps
 
 ### Apple 的立場：不規定唯一的用法
 
