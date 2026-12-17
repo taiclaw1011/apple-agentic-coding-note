@@ -1,5 +1,3 @@
-# Apple Agentic Coding Note
-
 Apple〈Agentic coding practice〉的繁體中文讀書筆記。
 
 〈Agentic coding practice〉是 Apple Developer 的系列影片，談開發者如何與 coding agent 一起工作：怎麼下指令、怎麼審查產出、怎麼把 agent 接進 Xcode 的工作流程。這個網站把每一集整理成繁體中文文字版，不看影片也讀得懂。
