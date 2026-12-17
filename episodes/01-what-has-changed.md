@@ -6,7 +6,7 @@
 > 2. 跟上 agent 的速度：該看什麼、可以略過什麼
 > 3. 可組合的 Xcode：四種接點，以及反過來接 Xcode
 >
-> 不看影片也讀得懂。想用聽的，可以看我做的中文講解影片（約 9 分鐘）：https://youtu.be/oCwIOZVnzps 。Apple 原影片：[What has changed? | Agentic coding practice (Episode 1)](https://developer.apple.com/videos/play/tech-talks/111470/)。
+> 不看影片也讀得懂。想用聽的，可以看我做的[中文講解影片（約 9 分鐘）](https://youtu.be/oCwIOZVnzps)。Apple 原影片：[What has changed?｜Agentic coding practice (Episode 1)](https://developer.apple.com/videos/play/tech-talks/111470/)。
 
 ## 先說清楚：怎麼分辨哪些是 Apple 說的
 
@@ -278,13 +278,13 @@ Nathan（從上下文判斷，字幕沒有標講者）說這個 MCP 功能很了
 
 ## 參考來源
 
-- Apple Developer 影片：[What has changed? | Agentic coding practice (Episode 1)](https://developer.apple.com/videos/play/tech-talks/111470/)
+- Apple Developer 影片：[What has changed?｜Agentic coding practice (Episode 1)](https://developer.apple.com/videos/play/tech-talks/111470/)
 - Apple 文件（2026-12-17 查閱）：
   - [Extending and customizing agents](https://developer.apple.com/documentation/xcode/extending-and-customizing-agents)
   - [Setting up coding intelligence](https://developer.apple.com/documentation/xcode/setting-up-coding-intelligence)
   - [Giving external agents access to Xcode](https://developer.apple.com/documentation/xcode/giving-external-agents-access-to-xcode)
   - [Writing code with intelligence in Xcode](https://developer.apple.com/documentation/xcode/writing-code-with-intelligence-in-xcode)
-- 我的中文講解影片：https://youtu.be/oCwIOZVnzps
+- 我的中文講解影片：[https://youtu.be/oCwIOZVnzps](https://youtu.be/oCwIOZVnzps)
 
 ---
 
