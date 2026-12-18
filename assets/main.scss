@@ -3,6 +3,11 @@
 
 @import "minima";
 
+.post-content h1 {
+  border-bottom: 1px solid #e8e8e8;
+  padding-bottom: 0.3em;
+}
+
 @media (prefers-color-scheme: dark) {
   body {
     background-color: #121212;
@@ -71,5 +76,9 @@
 
   hr {
     border-color: #333;
+  }
+
+  .post-content h1 {
+    border-bottom-color: #333;
   }
 }
