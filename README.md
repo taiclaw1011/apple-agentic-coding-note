@@ -6,9 +6,9 @@ Apple〈Agentic coding practice〉的繁體中文讀書筆記。
 
 ### Episode 1｜What has changed?（已發布）
 
-[跟 agent 寫程式，什麼變了？](episodes/01-what-has-changed.md)
+[「往左一點，又太右了」：跟 agent 寫程式，哪裡放手、哪裡盯緊](episodes/01-what-has-changed.md)
 
-寫程式的成本降低之後，工作方式跟著改變。全篇分三課：輕手還是重手、跟上 agent 的速度、可組合的 Xcode。想用聽的，另有[中文講解影片（約 9 分鐘）](https://youtu.be/oCwIOZVnzps)。
+跟 agent 來回「往左一點、又太右了」的蛇行，問題出在意圖沒講清楚。這篇談哪裡該放手、哪裡要盯緊：重手的判斷條件、風險分級審查，還有留後路。想用聽的，另有[中文講解影片（約 9 分鐘）](https://youtu.be/oCwIOZVnzps)。
 
 ### Episode 2｜Prototype with intention（已發布）
 
